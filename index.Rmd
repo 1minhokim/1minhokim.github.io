@@ -21,14 +21,8 @@ pre {
 </style>
 
 
-선임연구위원 (Senior Fellow)\
-[Korea Development Institute (KDI)](https://www.kdi.re.kr)\
-
-### Contact 
-
-minhokim at kdi.re.kr\
-263, Namsejong-ro, Sejong-si, 30149, Korea\
-+82-44-550-4144\
+선임연구위원 (Senior Fellow) at [Korea Development Institute (KDI)](https://www.kdi.re.kr)\
+Email: minhokim at kdi.re.kr 
 
 ### Employment
 
@@ -51,9 +45,15 @@ Development and International Economics
 
 * Firm dynamics and the the impact of industrial policy on economic development 
 * Designing and evaluating effective scale-up policies for SMEs 
-* Examining the effects of trade and FDI on productivity growth  
-* Exploring the role of intangible capitals, such as organizational capital, in digital transformation
 * Leveraging machine learning for data-driven policy targeting and decision-making
+* Exploring the role of intangible capitals, such as organizational capital, in digital transformation
+* Examining the effects of trade and FDI on productivity growth
+
+### Working Papers
+1. [The Plant-Level View of an Industrial Policy: The Korean Heavy Industry Drive of 1973](https://drive.google.com/file/d/1IPKVyvhZN_kg1UnugdSaRLURtatZX3kY/view) (with [Munseob Lee](https://sites.google.com/site/munseob) and [Yongseok Shin](https://sites.wustl.edu/yshin/)), conditionally accepted at *Review of Economics and Statistics* [[Article in VoxEU]](https://cepr.org/voxeu/columns/plant-level-view-industrial-policy-korean-heavy-industry-drive-1973) [[Article in NBER Digest]](https://www.nber.org/digest/202111/south-koreas-industrial-policy-growth-inefficiency)
+1. [Aim Better with Machine Learning: Enhancing Effectiveness of Government Credit Programs for SMEs](https://1minhokim.github.io/AI_policy.pdf) (with [Youngdeok Hwang](https://ydhwang.github.io))
+1. [The Causal Effect of Industrial Policy for SMEs: Evidence from South Korea's Policy Change](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5195647) (with [WooRam Park](https://sites.google.com/site/woorpark) and [Jisun Baek](https://sites.google.com/site/jisunbaekeconomics))
+
 
 ### Publications
 
@@ -63,10 +63,6 @@ Development and International Economics
 1. [Aggregate Productivity Growth in Korean Manufacturing: The Role of Young Plants](https://doi.org/10.23895/kdijep.2017.39.4.1), *KDI Journal of Economic Policy*, 39(4): 1–23, 2017. 
 1. The Influence of School Quality on Housing Prices in Korea (with Sunku Hahn and Tae-Hwan Kim), *Applied Economics*, 44(8), 2012.
 
-### Working Papers  
-1. [The Plant-Level View of an Industrial Policy: The Korean Heavy Industry Drive of 1973](https://drive.google.com/file/d/1IPKVyvhZN_kg1UnugdSaRLURtatZX3kY/view) (with [Munseob Lee](https://sites.google.com/site/munseob) and [Yongseok Shin](https://sites.wustl.edu/yshin/)) [[Article in VoxEU]](https://cepr.org/voxeu/columns/plant-level-view-industrial-policy-korean-heavy-industry-drive-1973) [[Article in NBER Digest]](https://www.nber.org/digest/202111/south-koreas-industrial-policy-growth-inefficiency)
-1. [Aim Better with Machine Learning: Enhancing Effectiveness of Government Credit Programs for SMEs](https://1minhokim.github.io/AI_policy.pdf) (with [Youngdeok Hwang](https://ydhwang.github.io))
-1. [The Causal Effect of Industrial Policy for SMEs: Evidence from South Korea's Policy Change](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5195647) (with [WooRam Park](https://sites.google.com/site/woorpark) and [Jisun Baek](https://sites.google.com/site/jisunbaekeconomics))
 
 ### Policy Papers
 
@@ -75,9 +71,11 @@ Development and International Economics
 1. [제조업 신생기업의 성장동력 역할 감소와 시사점 (Diminishing Role of Young Manufacturing Plants as Drivers of Growth)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3239343), *KDI FOCUS* No. 92, 2018 (in Korean).  [[Youtube]](https://youtu.be/gnwH10kd7LM)
 1. [자원분배와 생산성: 한국 제조업의 역동성과 시사점(Productivity Growth in Korean Manufacturing Industries: The Role of Young Plants vs. Small Plants)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3230518), *KDI Policy Study* 2017-05, 2017 (in Korean).
 
-#### Industrial and SME Policy
-1.	기업과 일자리 창출에 유효한 지역기반 정책 방향(Balancing Opportunities for Businesses and Individuals through Place-Based Policies),  Minho Kim and Duksang Cho et al.,  KDI Research Monograph, 2025, Forthcoming (in Korean).
-1.	혁신기업의 성장을 위한 스케일업 정책 개선 방향 연구(Enhancing Scale-Up Policies to Foster the Growth of Innovative Enterprises), In  Cultivating and Scaling Innovative Firms: Strategies for Creating New Growth Engine in Korea,  Minho Kim and Sunghoon Chung et al.,  KDI Research Monograph, 2024-05, 2024 (in Korean).
+#### Industrial and Business Support Policy
+1.	AI 강국을 향한 산업정책: 디지털 전환과 공급망, 인재 전략을 중심으로(Industrial Strategy in the AI Era: Building a Global AI Power through Digital Transformation, Supply Chain Competitiveness, and Talent Development), *KDI Research Monograph*, 2026, Forthcoming (in Korean).
+1.	기업과 일자리 창출에 유효한 지역기반 정책 방향(Balancing Opportunities for Businesses and Individuals through Place-Based Policies),  Minho Kim and Duksang Cho et al.,  *KDI Research Monograph*, 2025-12, 2025(in Korean).
+1. [기업의 성공적 스케일업을 위한 정책 지원체계 재구축 방안(Rebuilding Scale-up Support Policies: Toward an Integrated Framework)](https://www.kdi.re.kr/research/focusView?pub_no=19131), *KDI FOCUS* No. 151, 2026 (in Korean).[[English Ver.]](https://www.kdi.re.kr/eng/research/focusView?pub_no=19159)  [[Youtube]](https://youtu.be/CyeaZwRYdnw)
+1.	[혁신기업의 성장을 위한 스케일업 정책 개선 방향 연구(Enhancing Scale-Up Policies to Foster the Growth of Innovative Enterprises), In  Cultivating and Scaling Innovative Firms: Strategies for Creating New Growth Engine in Korea](https://www.kdi.re.kr/research/reportView?pub_no=18832),  Minho Kim and Sunghoon Chung et al.,  *KDI Research Monograph*, 2024-05, 2024 (in Korean).
 1. [챔피언으로 가는 길: 중소·중견 기업 지원정책의 전환방안(Path to National Champions: Transforming Support Policies for SMEs)](https://www.kdi.re.kr/research/focusView?pub_no=18548), *KDI FOCUS*, No. 138, 2024 (in Korean).[[English Ver.]](https://www.kdi.re.kr/eng/research/focusView?pub_no=18584) [[Youtube]](https://youtu.be/ah-lps3FQgs)
 1. [국가 챔피언 기업 육성정책: 산업 정책에서 승자 선정 전략의 효과와 시사점(National Champions and Industrial Policy: An Examination of the Effectiveness and Consequences of Picking Winners Strategy in Industrial Policy)](https://www.kdi.re.kr/research/reportView?pub_no=18362), *KDI Policy Study*, No. 2023-10, 2023 (in Korean). 
 1. [중소기업 적합업종제도의 경제적 효과와 정책방향(The economic effects of the Reservation Policy for SMEs and policy implications)](https://www.kdi.re.kr/research/forumView?pub_no=17621), *KDI Policy Forum* No. 289(2022-04), 2022 (in Korean). [[Youtube]](https://youtu.be/qVxhJogB_uM)
@@ -110,8 +108,8 @@ Development and International Economics
 1. 스마트 제조혁신 전략의 개선방안 (Policy Recommendations on Smart Manufacturing Innovation Strategy), KDI, 2019 (in Korean).
 
 #### Government-Commissioned Report
-1.	도약(Jump-Up) 프로그램 운영방식에 대한 연구(Pilot Study on the Operational Design of the Jump-Up Program), KDI, 2025 (in Korean).
-1.	제3차 중견기업 성장촉진 기본계획 수립 연구(Study on Establishing the 3rd Basic Plan for Promoting the Growth of Mid-Sized Enterprises), KDI, 2025 (in Korean).
+1.	[도약(Jump-Up) 프로그램 운영방식에 대한 연구(Pilot Study on the Operational Design of the Jump-Up Program)](https://www.kdi.re.kr/research/reportView?pub_no=19036), KDI, 2025 (in Korean).
+1.	[제3차 중견기업 성장촉진 기본계획 수립 연구(Study on Establishing the 3rd Basic Plan for Promoting the Growth of Mid-Sized Enterprises)](https://www.kdi.re.kr/research/reportView?pub_no=18819), KDI, 2025 (in Korean).
 1. 중소기업 정부지원 개선방향(Improvement Measures for Government SME Support Policies), KDI, 2024 (in Korean).
 1. 국익 제고를 위한 경제외교 전략 연구(Research on Economic Strategies to Promote National Interests through Cooperation with Foreign Countries), KDI, 2024 (in Korean).
 1. 안정적 요소 장기 수급 방안 연구(Research on Strategies for the Long-term Stable Supply of Urea for Vehicles), KDI, 2024 (in Korean).
@@ -131,6 +129,7 @@ Development and International Economics
 
 ### Commentary
 
+1. [될 때까지 매칭: 청년과 장년을 일자리로 끝까지 연결하는 법](https://eiec.kdi.re.kr/publish/columnView.do?cidx=15517&sel_year=2026&sel_month=04), 나라경제, Vol. 4, 2026
 1. [정부가 똑똑하게 일하라! 데이터 기반 정책 수립 전환 방안](https://1minhokim.github.io/데이터브리프V09_202401.pdf), NRC Data Brief, Vol. 9, 2024
 1. [인격적인 나이듦을 준비하자](https://news.kmib.co.kr/article/view.asp?arcid=0924232577), 국민일보, Feb. 22, 2022
 1. [공공부문 혁신을 위한 문샷 싱킹](https://news.kmib.co.kr/article/view.asp?arcid=0924227839), 국민일보, Jan. 18, 2022
@@ -146,7 +145,7 @@ Development and International Economics
 ### Teaching
 
 #### At KDI School of Public Policy and Management 
-*	Industrial Policy for Small and Medium Enterprises(SMEs), Fall 2025
+*	Industrial Policy for Small and Medium Enterprises(SMEs), Fall 2025, Spring 2026
 
 #### At Washington University in St. Louis
 
@@ -158,6 +157,7 @@ Development and International Economics
 
 ### Conference/Seminar Presentations (Recent) 
 
+* KDIS-World Bank Conference (Daejeon, Korea), 2025.
 * East Asian Economic Association International Conference (Seoul, Korea), 2023.
 * Society for the Advancement of Economic Theory (Virtual), 2021.
 * Singapore Management University (Singapore), 2019.
@@ -172,7 +172,9 @@ Development and International Economics
 
 ### Honors
 
-* Deputy Prime Minister's Commendation for Service Merit, Dec. 2021 & Dec. 2023   
+* Deputy Prime Minister and Minister of Science and ICT's Commendation for Service Merit, Feb. 2026
+* Minister of SMEs and Startups's Commendation for Service Merit, Dec. 2025
+* Deputy Prime Minister and Minister of Economy and Finance's Commendation for Service Merit, Dec. 2021 & Dec. 2023
 * KDI President's Commendation for Service Merit, Korea Development Institute, Mar. 2018 & Mar. 2021
 * Excellence Award for “Contest for Best Practices in Vigorous Research and Administration", National Research Council for Economics, Humanities, and Social Sciences, Jul. 2021
 * McDonnell Academy Scholar, Washington University in St. Louis, 2008-2013 
